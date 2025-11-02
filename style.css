@@ -1,0 +1,82 @@
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f5f5f5;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #570743;
+  margin-bottom: 30px;
+}
+
+.exercicios-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.exercicio {
+  background-color: #ffffff;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.exercicio:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.15);
+}
+
+.exercicio h2 {
+  color: #570743;
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+input {
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid #000000;
+  margin-left: 10px;
+  width: 100px;
+  outline: none;
+  transition: border 0.2s;
+}
+
+input:focus {
+  border: 2px solid #f13ebc;
+}
+
+button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background-color: #f13ebc;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+button:hover {
+  background-color: #3d002b;
+  transform: translateY(-2px);
+}
+
+.resultado {
+  margin-top: 15px;
+  font-weight: bold;
+  color: #ff00bf;
+}
